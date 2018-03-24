@@ -2,16 +2,24 @@
 
 Скрипт по отображению расклада по ставкам и охвату Аукциона на поиске и процента охвата в РСЯ в зависимости от ставки
 
+
+
 ## Аукцион
 ![Аукцион](https://raw.githubusercontent.com/SergeyLossev/direct_grafics/master/Auction.png)
+
 
 
 
 ## РСЯ
 ![Аукцион](https://raw.githubusercontent.com/SergeyLossev/direct_grafics/master/Rsya.png)
 
+
+
 Для установки скрипта необходимо перейти по [ссылке](https://raw.githubusercontent.com/SergeyLossev/direct_grafics/master/direct_grafics_git.js), скопировать содержимое и вставить в букмарклет. [Букмарклет](https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BA%D0%BC%D0%B0%D1%80%D0%BA%D0%BB%D0%B5%D1%82) - это обычная браузерная закладка с javascript-кодом, вместо адреса страницы
+
 ![Как создать букмарклет](https://raw.githubusercontent.com/SergeyLossev/direct_grafics/master/bookmarklet.png)
+
+
 
 Для запуска необходимо открыть соответствующую страницу Яндекс.Директа и кликнуть по закладке. Теперь, после наведения курсора мышки на поле ввода, отобразятся графики охвата и аукциона (в зависимости от выбранного режима в интерфейсе).
 
