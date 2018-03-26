@@ -26,7 +26,4 @@
 Чтобы установить ставку прямо на графике, необходимо кликнуть по одной из его точек. Чтобы вернуть к исходному - кликнуть по зелёной линии, обозначающей исходную величину ставки
 
 
-Обсуждения и комментарии к НОВОЙ версии скрипта тут - [https://www.facebook.com/LossevSergey/posts/1565872393468720](https://www.facebook.com/LossevSergey/posts/1565872393468720)
-
-Дополнительное описание и комментарии пользователей СТАРОЙ версии доступны здесь -
- [https://www.facebook.com/LossevSergey/posts/1250769384979024](https://www.facebook.com/LossevSergey/posts/1250769384979024)
+Обсуждения и комментарии к скрипту - [https://www.facebook.com/LossevSergey/posts/1565872393468720](https://www.facebook.com/LossevSergey/posts/1565872393468720)
